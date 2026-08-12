@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Jampa Souvenirs | Catálogo de Produtos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     CAPA
+========================= -->
+
+<header class="capa">
+
+    <img
+        src="imagens/logo.jpg"
+        alt="Jampa Souvenirs"
+        class="logo"
+    >
+
+    <div class="linha"></div>
+
+    <h1>
+        CATÁLOGO DE PRODUTOS
+    </h1>
+
+    <p>
+        Lembranças que guardam momentos especiais!
+    </p>
+
+</header>
+
+
+
+<!-- =========================
+     PRODUTOS
+========================= -->
+
+<main class="catalogo">
+
+    <h2>
+        Nossos Produtos
+    </h2>
+
+
+    <div class="produtos">
+
+
+        <!-- PRODUTO 001 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 001
+            </span>
+
+            <img
+                src="imagens/produto-001.jpeg"
+                alt="Produto 001"
+            >
+
+            <button
+                 class="botao-video"
+                onclick="abrirVideo('videos/ima-geladeira-abridor.mp4', 'produto-001')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 002 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 002
+            </span>
+
+            <img
+                src="imagens/produto-002.jpeg"
+                alt="Produto 002"
+            >
+
+            <button
+                class="botao-video"
+               onclick="abrirVideo('videos/chaveiro-02.mp4', 'produto 002')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 003 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 003
+            </span>
+
+            <img
+                src="imagens/produto-003.jpeg"
+                alt="Produto 003"
+            >
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/chaveiro-03.mp4', 'Produto 003')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 004 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 004
+            </span>
+
+            <img
+                src="imagens/produto-004.jpeg"
+                alt="Produto 004"
+            >
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/chaveiro-04.mp4', 'Produto 004')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 005 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 005
+            </span>
+
+            <img
+                src="imagens/produto-005.jpeg"
+                alt="Produto 005"
+            >
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/', 'Produto 005')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 006 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 006
+            </span>
+
+            <img
+                src="imagens/produto-006.jpeg"
+                alt="Produto 006"
+            >
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/chaveiro-06.mp4', 'Produto 006')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 007 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 007
+            </span>
+
+            <img
+                src="imagens/produto-008.jpeg"
+                alt="Produto 007"
+            >
+
+            <!--
+            Se tiver vídeo para este produto,
+            coloque o caminho aqui.
+            -->
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/produto-07.mp4', 'Produto 007')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PRODUTO 008 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 008
+            </span>
+
+            <img
+                src="imagens/chaveiro-time.jpeg"
+                alt="Produto 008"
+            >
+
+            <button
+                class="botao-video"
+                onclick="abrirVideo('videos/chaveiro-08.mp4','Produto 008')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+<!-- PRODUTO 001 -->
+
+        <div class="produto">
+
+            <span class="codigo">
+                CÓDIGO 009
+            </span>
+
+            <img
+                src="imagens/imã 09.jpeg"
+                alt="Produto 009"
+            >
+
+            <button
+                 class="botao-video"
+                onclick="abrirVideo('videos/imã-09.mp4','produto-009')"
+            >
+
+                ▶ VER VÍDEO DO PRODUTO
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</main>
+
+
+
+<!-- =========================
+     JANELA DO VÍDEO
+========================= -->
+
+<div
+    id="modalVideo"
+    class="modal-video"
+>
+
+
+    <div class="janela-video">
+
+
+        <button
+            class="fechar"
+            onclick="fecharVideo()"
+        >
+
+            ×
+
+        </button>
+
+
+        <h2 id="tituloVideo">
+            Vídeo do produto
+        </h2>
+
+
+        <video
+            id="videoProduto"
+            controls
+            playsinline
+        >
+
+            Seu navegador não suporta vídeos.
+
+        </video>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================
+     RODAPÉ
+========================= -->
+
+<footer>
+
+    JAMPA SOUVENIRS
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
